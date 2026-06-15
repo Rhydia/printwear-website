@@ -1,0 +1,414 @@
+@keyframes hero-wave-drift {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.65;
+  }
+  50% {
+    transform: translateY(-20px) scale(1.03);
+    opacity: 0.95;
+  }
+}
+
+@keyframes hero-blob-drift {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(14px, -16px) scale(1.04);
+  }
+  66% {
+    transform: translate(-10px, 12px) scale(0.97);
+  }
+}
+
+@keyframes hero-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes hero-curve-drift {
+  0%,
+  100% {
+    transform: rotate(-5deg) translateY(0);
+    opacity: 0.28;
+  }
+  50% {
+    transform: rotate(-3deg) translateY(-10px);
+    opacity: 0.52;
+  }
+}
+
+@keyframes hero-particle-drift-1 {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(6px, -14px);
+  }
+  50% {
+    transform: translate(-4px, -22px);
+  }
+  75% {
+    transform: translate(8px, -10px);
+  }
+}
+
+@keyframes hero-particle-drift-2 {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  33% {
+    transform: translate(-10px, -8px);
+  }
+  66% {
+    transform: translate(12px, -18px);
+  }
+}
+
+@keyframes hero-particle-drift-3 {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-6px, -16px);
+  }
+}
+
+@keyframes hero-particle-drift-4 {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  40% {
+    transform: translate(14px, -6px);
+  }
+  80% {
+    transform: translate(-8px, -20px);
+  }
+}
+
+@keyframes hero-particle-drift-5 {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  30% {
+    transform: translate(5px, 8px);
+  }
+  70% {
+    transform: translate(-12px, -12px);
+  }
+}
+
+@keyframes hero-particle-twinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+    filter: brightness(0.85);
+  }
+  45% {
+    opacity: 0.95;
+    filter: brightness(1.35);
+  }
+  55% {
+    opacity: 0.55;
+    filter: brightness(1.1);
+  }
+}
+
+@keyframes hero-streak-drift {
+  0%,
+  100% {
+    transform: rotate(var(--streak-rotate, 25deg)) translateX(0);
+    opacity: 0.2;
+  }
+  50% {
+    transform: rotate(var(--streak-rotate, 25deg)) translateX(24px);
+    opacity: 0.55;
+  }
+}
+
+@keyframes hero-orb-float {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-18px) scale(1.02);
+  }
+}
+
+.hero-bg-base {
+  background: linear-gradient(155deg, #0a101c 0%, #0f172a 35%, #162032 58%, #0f172a 100%);
+}
+
+.hero-edge-wave-left {
+  background: linear-gradient(
+    105deg,
+    rgba(249, 115, 22, 0.28) 0%,
+    rgba(249, 115, 22, 0.1) 30%,
+    transparent 64%
+  );
+  filter: blur(52px);
+  animation: hero-wave-drift 10s ease-in-out infinite;
+}
+
+.hero-edge-wave-right {
+  background: linear-gradient(
+    255deg,
+    rgba(249, 115, 22, 0.24) 0%,
+    rgba(249, 115, 22, 0.08) 32%,
+    transparent 68%
+  );
+  filter: blur(56px);
+  animation: hero-wave-drift 12s ease-in-out infinite;
+  animation-delay: -2.5s;
+}
+
+.hero-animate-blob {
+  animation: hero-blob-drift 11s ease-in-out infinite;
+}
+
+.hero-animate-blob-delayed {
+  animation: hero-blob-drift 13s ease-in-out infinite;
+  animation-delay: -4.5s;
+}
+
+.hero-animate-glow {
+  animation: hero-glow-pulse 6s ease-in-out infinite;
+}
+
+.hero-title-glow {
+  background: radial-gradient(
+    ellipse 78% 62% at 50% 42%,
+    rgba(249, 115, 22, 0.18) 0%,
+    rgba(249, 115, 22, 0.06) 42%,
+    transparent 74%
+  );
+}
+
+.hero-curve {
+  border: 1px solid rgba(249, 115, 22, 0.12);
+  border-radius: 50%;
+  animation: hero-curve-drift 16s ease-in-out infinite;
+}
+
+.hero-curve-1 {
+  inset: 6% 10% auto 6%;
+  height: 58%;
+}
+
+.hero-curve-2 {
+  inset: 14% 16% auto 14%;
+  height: 44%;
+  border-color: rgba(255, 255, 255, 0.05);
+  animation-delay: -3s;
+}
+
+.hero-curve-3 {
+  inset: auto 8% 10% 8%;
+  height: 40%;
+  animation-delay: -6s;
+}
+
+.hero-curve-4 {
+  inset: 22% 28% auto 28%;
+  height: 32%;
+  border-color: rgba(249, 115, 22, 0.08);
+  animation-delay: -9s;
+}
+
+.hero-curve-5 {
+  inset: auto 22% 18% 22%;
+  height: 28%;
+  border-color: rgba(255, 255, 255, 0.04);
+  animation-delay: -12s;
+}
+
+.hero-orb-circle {
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  background: radial-gradient(circle, rgba(249, 115, 22, 0.04) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: hero-orb-float 18s ease-in-out infinite;
+}
+
+.hero-orb-circle-1 {
+  left: -8%;
+  top: 18%;
+  width: min(420px, 55vw);
+  height: min(420px, 55vw);
+}
+
+.hero-orb-circle-2 {
+  right: -6%;
+  bottom: 8%;
+  width: min(380px, 48vw);
+  height: min(380px, 48vw);
+  animation-delay: -6s;
+}
+
+.hero-orb-circle-3 {
+  left: 38%;
+  top: -12%;
+  width: min(320px, 42vw);
+  height: min(320px, 42vw);
+  border-color: rgba(249, 115, 22, 0.06);
+  animation-delay: -10s;
+}
+
+.hero-streak {
+  position: absolute;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(249, 115, 22, 0.15) 20%,
+    rgba(251, 146, 60, 0.55) 50%,
+    rgba(249, 115, 22, 0.15) 80%,
+    transparent 100%
+  );
+  filter: blur(1.5px);
+  animation: hero-streak-drift 9s ease-in-out infinite;
+}
+
+.hero-streak-1 {
+  left: 8%;
+  top: 28%;
+  width: min(180px, 28vw);
+  --streak-rotate: 22deg;
+}
+
+.hero-streak-2 {
+  right: 10%;
+  top: 42%;
+  width: min(220px, 32vw);
+  --streak-rotate: -18deg;
+  animation-delay: -3s;
+}
+
+.hero-streak-3 {
+  left: 18%;
+  bottom: 22%;
+  width: min(160px, 24vw);
+  --streak-rotate: 35deg;
+  animation-delay: -5.5s;
+}
+
+.hero-streak-4 {
+  right: 22%;
+  top: 18%;
+  width: min(140px, 22vw);
+  --streak-rotate: -32deg;
+  animation-delay: -7s;
+}
+
+.hero-particle-drift-1 {
+  animation-name: hero-particle-drift-1;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.hero-particle-drift-2 {
+  animation-name: hero-particle-drift-2;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.hero-particle-drift-3 {
+  animation-name: hero-particle-drift-3;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.hero-particle-drift-4 {
+  animation-name: hero-particle-drift-4;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.hero-particle-drift-5 {
+  animation-name: hero-particle-drift-5;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.hero-particle-tiny {
+  background: rgba(249, 115, 22, 0.5);
+  box-shadow: 0 0 4px rgba(249, 115, 22, 0.35);
+}
+
+.hero-particle-medium {
+  background: rgba(249, 115, 22, 0.72);
+  box-shadow:
+    0 0 6px rgba(249, 115, 22, 0.5),
+    0 0 14px rgba(249, 115, 22, 0.22);
+}
+
+.hero-particle-large {
+  background: rgba(251, 146, 60, 0.88);
+  box-shadow:
+    0 0 10px rgba(249, 115, 22, 0.65),
+    0 0 22px rgba(249, 115, 22, 0.32),
+    0 0 36px rgba(249, 115, 22, 0.14);
+}
+
+.hero-grid-overlay {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(ellipse at center, black 28%, transparent 80%);
+}
+
+.hero-vignette {
+  background: radial-gradient(ellipse at center, transparent 0%, #0f172a 74%);
+}
+
+.hero-accent-text {
+  color: #f97316;
+  text-shadow: 0 0 40px rgba(249, 115, 22, 0.35);
+}
+
+.hero-glass-stats {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.07) 0%,
+    rgba(255, 255, 255, 0.03) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 24px 60px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(16px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-edge-wave-left,
+  .hero-edge-wave-right,
+  .hero-animate-blob,
+  .hero-animate-blob-delayed,
+  .hero-animate-glow,
+  .hero-curve,
+  .hero-orb-circle,
+  .hero-streak,
+  .hero-particle-drift-1,
+  .hero-particle-drift-2,
+  .hero-particle-drift-3,
+  .hero-particle-drift-4,
+  .hero-particle-drift-5,
+  .hero-particle-twinkle {
+    animation: none !important;
+  }
+}

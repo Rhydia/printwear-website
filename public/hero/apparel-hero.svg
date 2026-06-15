@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e293b"/>
+      <stop offset="0.5" stop-color="#334155"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#475569"/>
+      <stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f97316"/>
+      <stop offset="1" stop-color="#ea580c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.6">
+      <stop stop-color="#f97316" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <path d="M120 280 L280 220 L440 280 L440 720 L120 720 Z" fill="#3f4f63" opacity="0.95"/>
+  <path d="M120 280 L280 380 L440 280" fill="#52637a"/>
+  <rect x="255" y="380" width="50" height="140" rx="4" fill="url(#accent)" opacity="0.85"/>
+  <rect x="180" y="300" width="200" height="50" rx="4" fill="#64748b"/>
+  <path d="M300 360 L400 320 L500 360 L500 680 L300 680 Z" fill="url(#shirt)"/>
+  <ellipse cx="400" cy="340" rx="55" ry="22" fill="#64748b"/>
+  <rect x="355" y="430" width="90" height="70" rx="6" fill="url(#accent)" opacity="0.9"/>
+  <text x="400" y="475" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="14" font-weight="700">LOGO</text>
+  <path d="M480 340 L580 300 L680 340 L680 700 L480 700 Z" fill="#475569"/>
+  <path d="M480 340 L580 420 L680 340" fill="#334155"/>
+  <ellipse cx="580" cy="320" rx="50" ry="20" fill="#334155"/>
+  <rect x="545" y="480" width="70" height="55" rx="4" fill="#f97316" opacity="0.75"/>
+  <rect x="140" y="760" width="180" height="24" rx="4" fill="#64748b"/>
+  <rect x="130" y="790" width="200" height="24" rx="4" fill="#52637a"/>
+  <rect x="120" y="820" width="220" height="24" rx="4" fill="#475569"/>
+  <rect x="150" y="770" width="60" height="8" rx="2" fill="url(#accent)" opacity="0.8"/>
+  <path d="M520 740 L620 720 L720 740 L720 920 L520 920 Z" fill="#334155"/>
+  <path d="M620 720 L620 680 L660 680 L660 720" fill="#475569"/>
+  <rect x="595" y="780" width="50" height="40" rx="3" fill="url(#accent)" opacity="0.7"/>
+  <ellipse cx="400" cy="960" rx="320" ry="24" fill="#000" opacity="0.25"/>
+</svg>
